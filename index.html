@@ -11,10 +11,11 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a href="#inicio" class="logo">&lt;DAW<span>Cast</span>/&gt;</a>
+      <a href="index.html" class="logo">&lt;DAW<span>Cast</span>/&gt;</a>
       <nav>
         <a href="#episodios">Episodios</a>
         <a href="#sobre">Sobre el podcast</a>
+        <a href="#contacto">Contacto</a>
       </nav>
     </div>
   </header>
@@ -28,13 +29,16 @@
           Qué se estudia, qué herramientas se usan y cómo sacarle partido a
           los dos años del ciclo. Dale al play y escucha.
         </p>
-        <a href="#episodios" class="btn">Ver episodios</a>
+        <div class="hero-actions">
+          <a href="#episodios" class="btn">Ver episodios</a>
+          <div class="pills" data-platforms></div>
+        </div>
       </div>
     </section>
 
     <section id="episodios" class="container">
       <h2>Episodios</h2>
-      <div id="episode-list" class="episode-list" aria-live="polite"></div>
+      <div id="episode-list" class="episode-list"></div>
     </section>
 
     <section id="sobre" class="container about">
@@ -45,14 +49,26 @@
         módulo o una etapa del ciclo, con ejemplos prácticos y consejos.
       </p>
     </section>
+
+    <section id="contacto" class="container contact">
+      <h2>Contacto</h2>
+      <p>¿Tienes una pregunta, una sugerencia de tema o quieres participar? Escríbeme:</p>
+      <p class="mail"><a data-email href="#"></a></p>
+      <p>O encuéntranos en redes:</p>
+      <div class="pills" data-socials></div>
+    </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container">
-      <p>© <span id="year"></span> DAW Cast · Hecho con HTML, CSS y JavaScript</p>
+    <div class="container footer-inner">
+      <div class="pills" data-socials></div>
+      <p><a data-email href="#"></a></p>
+      <p>© <span data-year></span> DAW Cast · Hecho con HTML, CSS y JavaScript</p>
     </div>
   </footer>
 
+  <script src="js/episodes.js"></script>
+  <script src="js/player.js"></script>
   <script src="js/script.js"></script>
 </body>
 </html>
